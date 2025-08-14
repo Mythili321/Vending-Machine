@@ -6,7 +6,7 @@ The vending machine accepts **₹1** and **₹2** coins.
 When the total inserted amount reaches **₹5**, the machine:
 - Dispenses a product
 - If more than ₹5 is inserted, it also returns the change
-- 
+
 The design is tested with a Verilog testbench and simulated in **Vivado**.
 
 ## Features
